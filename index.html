@@ -108,204 +108,187 @@
 
       <div class="flex items-center space-x-1 bg-slate-950/55 p-1 rounded-full border border-amber-400/25 shrink-0">
         <button onclick="switchTab(0)" class="tab-btn px-3 py-1 rounded-full text-[11px] font-semibold transition-all duration-300 bg-amber-500 text-slate-950 shadow" data-tab="0">
-          1. Option Soin &amp; Cadeau
+          1. Surclassement + Cadeau
         </button>
         <button onclick="switchTab(1)" class="tab-btn px-3 py-1 rounded-full text-[11px] font-medium transition-all duration-300 text-slate-200 hover:text-white hover:bg-slate-800/70" data-tab="1">
-          2. Autres Soins &amp; Extras
+          2. Soins &amp; Extras
         </button>
       </div>
     </header>
 
-    <!-- NỘI DUNG CHÍNH (TIẾNG PHÁP) -->
+    <!-- NỘI DUNG CHÍNH -->
     <main class="flex-1 flex flex-col justify-center my-2 overflow-hidden">
 
-      <!-- TRANG 1: OPTION SOIN & CADEAU OFFERT -->
+      <!-- TRANG 1: SURCLASSEMENT PIEDS & MAINS + CADEAU OFFERT + VENTE EN SALON -->
       <div id="tab-content-0" class="tab-content space-y-3">
         <div class="border-b border-amber-400/35 pb-2 flex justify-between items-end gap-3">
           <div>
             <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-amber-300 uppercase tracking-[0.14em]">
-              ✨ OPTION SOIN &amp; CADEAU OFFERT
+              🎁 SURCLASSEMENT + CRÈME OFFERTE
             </span>
             <h2 class="text-xl md:text-2xl font-serif font-semibold text-amber-100 mt-0.5 leading-tight">
-              Améliorez votre Manucure ou Pédicure
+              Peau Sèche ? Ajoutez un Soin &amp; Repartez avec un Cadeau
             </h2>
           </div>
-          <span class="text-xs text-amber-100/90 italic text-right max-w-md leading-snug">
-            Réparez la peau sèche et crevassée et repartez avec une crème réparatrice offerte.
+          <span class="text-xs text-amber-200 font-medium shrink-0">
+            15 min · +$20
           </span>
         </div>
 
         <div class="grid grid-cols-2 gap-3.5">
-          <!-- Pour les Pédicures -->
+          <!-- PIEDS -->
           <div class="bg-slate-950/65 backdrop-blur-md p-4 rounded-xl border border-amber-400/30 shadow-lg flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
                 <h3 class="text-base md:text-lg font-serif font-semibold text-amber-300 flex items-center">
-                  <span class="mr-2 text-lg">🦶</span> Pour les Pédicures
+                  <span class="mr-2 text-lg">🦶</span> Pieds (Pédicure)
                 </h3>
                 <span class="bg-amber-400/20 border border-amber-400/50 text-amber-200 font-semibold text-xs px-2.5 py-0.5 rounded-full shrink-0">
                   +$20 · 15 min
                 </span>
               </div>
 
-              <div class="bg-red-950/45 border border-amber-400/25 rounded-lg px-3 py-2 mb-2.5">
-                <p class="text-xs md:text-sm font-semibold text-amber-100 leading-snug">
-                  Choisissez l'option : <span class="text-white">Soin Anti-Callosités Intensif (Talons)</span>
-                </p>
-              </div>
-
-              <p class="text-xs md:text-sm text-slate-200 leading-relaxed mb-3">
-                Traitement intensif des talons et chevilles secs et crevassés + massage léger.
+              <p class="text-sm font-semibold text-white mb-1">
+                Soin Anti-Callosités (Talons)
+              </p>
+              <p class="text-xs text-slate-200 mb-3">
+                Talons et chevilles secs + massage léger.
               </p>
             </div>
 
             <div class="bg-gradient-to-r from-emerald-950/85 via-emerald-900/55 to-amber-950/55 border border-emerald-400/50 rounded-xl p-3 shadow-inner">
-              <div class="flex items-start gap-2.5">
-                <span class="text-lg leading-none mt-0.5">🎁</span>
-                <div>
-                  <p class="text-xs md:text-sm font-semibold text-emerald-200 leading-snug">
-                    1 Crème Réparatrice aux Herbes (20 g) OFFERTE
-                  </p>
-                  <p class="text-[11px] md:text-xs text-amber-100/90 mt-0.5">
-                    (au choix : <strong class="text-amber-300 font-semibold">Astragale</strong>, <strong class="text-amber-300 font-semibold">Huile d'Olive</strong> ou <strong class="text-amber-300 font-semibold">Aloe Vera</strong>)
-                  </p>
-                </div>
-              </div>
+              <p class="text-xs md:text-sm font-semibold text-emerald-200">
+                🎁 Crème aux Herbes (20 g) OFFERTE
+              </p>
+              <p class="text-[11px] text-amber-100/90 mt-0.5">
+                <strong class="text-amber-300">Astragale</strong> · <strong class="text-amber-300">Huile d'Olive</strong> · <strong class="text-amber-300">Aloe Vera</strong>
+              </p>
             </div>
           </div>
 
-          <!-- Pour les Manucures -->
+          <!-- MAINS -->
           <div class="bg-slate-950/65 backdrop-blur-md p-4 rounded-xl border border-amber-400/30 shadow-lg flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
                 <h3 class="text-base md:text-lg font-serif font-semibold text-amber-300 flex items-center">
-                  <span class="mr-2 text-lg">💅</span> Pour les Manucures
+                  <span class="mr-2 text-lg">💅</span> Mains (Manucure)
                 </h3>
                 <span class="bg-amber-400/20 border border-amber-400/50 text-amber-200 font-semibold text-xs px-2.5 py-0.5 rounded-full shrink-0">
                   $20 · 15 min
                 </span>
               </div>
 
-              <div class="bg-red-950/45 border border-amber-400/25 rounded-lg px-3 py-2 mb-2.5">
-                <p class="text-xs md:text-sm font-semibold text-amber-100 leading-snug">
-                  Choisissez l'option : <span class="text-white">Gommage Exfoliant &amp; Soin Peau Sèche</span>
-                </p>
-              </div>
-
-              <p class="text-xs md:text-sm text-slate-200 leading-relaxed mb-3">
-                Gommage doux et massage relaxant pour mains et doigts secs.
+              <p class="text-sm font-semibold text-white mb-1">
+                Gommage &amp; Soin Peau Sèche
+              </p>
+              <p class="text-xs text-slate-200 mb-3">
+                Exfoliation douce + massage mains et doigts.
               </p>
             </div>
 
             <div class="bg-gradient-to-r from-emerald-950/85 via-emerald-900/55 to-amber-950/55 border border-emerald-400/50 rounded-xl p-3 shadow-inner">
-              <div class="flex items-start gap-2.5">
-                <span class="text-lg leading-none mt-0.5">🎁</span>
-                <div>
-                  <p class="text-xs md:text-sm font-semibold text-emerald-200 leading-snug">
-                    1 Crème Réparatrice aux Herbes (20 g) OFFERTE
-                  </p>
-                  <p class="text-[11px] md:text-xs text-amber-100/90 mt-0.5">
-                    (au choix : <strong class="text-amber-300 font-semibold">Astragale</strong>, <strong class="text-amber-300 font-semibold">Huile d'Olive</strong> ou <strong class="text-amber-300 font-semibold">Aloe Vera</strong>)
-                  </p>
-                </div>
-              </div>
+              <p class="text-xs md:text-sm font-semibold text-emerald-200">
+                🎁 Crème aux Herbes (20 g) OFFERTE
+              </p>
+              <p class="text-[11px] text-amber-100/90 mt-0.5">
+                <strong class="text-amber-300">Astragale</strong> · <strong class="text-amber-300">Huile d'Olive</strong> · <strong class="text-amber-300">Aloe Vera</strong>
+              </p>
             </div>
           </div>
         </div>
 
-        <div class="bg-gradient-to-r from-amber-500/20 via-red-950/65 to-slate-950/85 backdrop-blur-md border border-amber-400/50 rounded-xl p-3.5 shadow-lg flex items-center justify-between gap-4">
+        <!-- VENTE EN SALON -->
+        <div class="bg-gradient-to-r from-amber-500/20 via-red-950/65 to-slate-950/85 backdrop-blur-md border border-amber-400/50 rounded-xl px-4 py-3 shadow-lg flex items-center justify-between gap-4">
           <div class="flex items-center gap-3 min-w-0">
-            <div class="w-10 h-10 rounded-lg bg-amber-400/20 border border-amber-400/45 flex items-center justify-center text-lg shrink-0">
-              🛍️
-            </div>
-            <div class="min-w-0">
-              <p class="text-[11px] font-semibold uppercase tracking-wider text-amber-300 mb-0.5">
-                Disponible en Salon pour Soin à Domicile
-              </p>
-              <p class="text-xs md:text-sm text-slate-100 leading-snug">
-                <strong class="text-amber-200 font-semibold">Crème Japonaise à 10 % d'Urée (100 g)</strong> — Hydratation et réparation intenses pour talons, chevilles et doigts très secs (avec acide hyaluronique et squalane). <strong class="text-amber-300 font-semibold">Demandez à l'accueil pour acheter !</strong>
-              </p>
-            </div>
+            <span class="text-xl shrink-0">🛍️</span>
+            <p class="text-xs md:text-sm text-slate-100 leading-snug">
+              <strong class="text-amber-200 font-semibold">En vente sur place (100 g) :</strong> Crème Japonaise à 10 % d'Urée (Acide Hyaluronique &amp; Squalane) pour peau très sèche. <strong class="text-amber-300 font-semibold">À l'accueil !</strong>
+            </p>
           </div>
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-300 bg-amber-400/15 border border-amber-400/40 px-2.5 py-1 rounded-full shrink-0">
+            100 g · Salon
+          </span>
         </div>
       </div>
 
-      <!-- TRANG 2: AUTRES SOINS & EXTRAS -->
+      <!-- TRANG 2: TREATMENT CHÂN TAY (PARAFFIN, COLLAGÈNE) & EXTRAS -->
       <div id="tab-content-1" class="tab-content hidden space-y-3">
         <div class="border-b border-amber-400/35 pb-2 flex justify-between items-end gap-2">
           <div>
             <span class="text-[11px] font-semibold text-amber-300 uppercase tracking-[0.14em]">
-              ✨ SURCLASSEMENTS POPULAIRES
+              ✨ SOINS CIBLÉS &amp; EXTRAS
             </span>
             <h2 class="text-xl md:text-2xl font-serif font-semibold text-amber-100 mt-0.5 leading-tight">
-              Autres Soins Spa, Protection &amp; Nail Art
+              Paraffine, Collagène &amp; Extras Rapides
             </h2>
           </div>
           <span class="text-xs text-amber-100/85 italic shrink-0">
-            Personnalisez votre rendez-vous
+            À ajouter à votre service
           </span>
         </div>
 
         <div class="grid grid-cols-2 gap-3.5">
+          <!-- Cột 1: Paraffine, Collagène & Soin -->
           <div class="bg-slate-950/65 backdrop-blur-md p-4 rounded-xl border border-amber-400/30 shadow-lg flex flex-col justify-center">
             <h3 class="text-base font-serif font-semibold text-amber-300 mb-2.5 flex items-center">
-              <i data-lucide="heart" class="w-4 h-4 mr-2 text-amber-400 shrink-0"></i> Soins Spa &amp; Protection
+              <i data-lucide="heart" class="w-4 h-4 mr-2 text-amber-400 shrink-0"></i> Paraffine, Collagène &amp; Soin
             </h3>
             <div class="text-xs md:text-[13px] space-y-2 leading-snug">
               <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
-                <span class="text-slate-100 pr-2">Paraffine Chaude Mains</span>
+                <span class="text-slate-100 font-medium">Paraffine Chaude Mains</span>
                 <span class="font-semibold text-amber-200 shrink-0">$12 · 10 min</span>
               </div>
               <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
-                <span class="text-slate-100 pr-2">Paraffine Chaude Pieds</span>
+                <span class="text-slate-100 font-medium">Paraffine Chaude Pieds</span>
                 <span class="font-semibold text-amber-200 shrink-0">$15 · 10 min</span>
               </div>
               <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
-                <span class="text-slate-100 pr-2">Soin au Collagène</span>
+                <span class="text-slate-100 font-medium">Soin au Collagène</span>
                 <span class="font-semibold text-amber-200 shrink-0">$10 · 10 min</span>
               </div>
               <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
-                <span class="text-slate-100 pr-2">Gel Calcium Renforcé</span>
-                <span class="font-semibold text-amber-300 shrink-0">+$5 · 5 min</span>
-              </div>
-              <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
-                <span class="text-slate-100 pr-2">Nettoyage des Cuticules</span>
+                <span class="text-slate-100 font-medium">Nettoyage Cuticules</span>
                 <span class="font-semibold text-amber-200 shrink-0">$10 · 5 min</span>
               </div>
+              <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
+                <span class="text-slate-100 font-medium">Gel Calcium Renforcé</span>
+                <span class="font-semibold text-amber-300 shrink-0">+$5 · 5 min</span>
+              </div>
               <div class="flex justify-between items-center">
-                <span class="text-slate-100 pr-2">Gainage Protecteur (Ongles Naturels)</span>
-                <span class="font-semibold text-amber-300 shrink-0">$37 – $52 · 45 min</span>
+                <span class="text-slate-100 font-medium">Gainage Ongles Naturels</span>
+                <span class="font-semibold text-amber-300 shrink-0">$37–$52 · 45 min</span>
               </div>
             </div>
           </div>
 
+          <!-- Cột 2: Shellac, Nail Art & Retrait -->
           <div class="bg-slate-950/65 backdrop-blur-md p-4 rounded-xl border border-amber-400/30 shadow-lg flex flex-col justify-center">
             <h3 class="text-base font-serif font-semibold text-amber-300 mb-2.5 flex items-center">
-              <i data-lucide="sparkles" class="w-4 h-4 mr-2 text-amber-400 shrink-0"></i> Éclat Shellac &amp; Nail Art
+              <i data-lucide="sparkles" class="w-4 h-4 mr-2 text-amber-400 shrink-0"></i> Shellac, Nail Art &amp; Retrait
             </h3>
             <div class="text-xs md:text-[13px] space-y-2 leading-snug">
               <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
-                <span class="text-slate-100 pr-2">Surclassement Vernis Shellac</span>
+                <span class="text-slate-100 font-medium">Option Shellac</span>
                 <span class="font-semibold text-amber-300 shrink-0">+$10</span>
               </div>
               <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
-                <span class="text-slate-100 pr-2">Nail Art Simple (French, lignes, points)</span>
+                <span class="text-slate-100 font-medium">Nail Art Simple</span>
                 <span class="font-semibold text-amber-200 shrink-0">$10 · 15 min</span>
               </div>
               <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
-                <span class="text-slate-100 pr-2">Effet Chrome ou Œil de Chat</span>
+                <span class="text-slate-100 font-medium">Chrome / Œil de Chat</span>
                 <span class="font-semibold text-amber-200 shrink-0">$15 · 15 min</span>
               </div>
               <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
-                <span class="text-slate-100 pr-2">Peinture à main, 3D, Sur mesure</span>
+                <span class="text-slate-100 font-medium">3D / Sur Mesure</span>
                 <span class="font-semibold text-amber-300 shrink-0">$25+ · 45 min</span>
               </div>
               <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
-                <span class="text-slate-100 pr-2">Retrait Shellac / Pose d'ongles</span>
+                <span class="text-slate-100 font-medium">Retrait (Shellac / Pose)</span>
                 <span class="font-semibold text-amber-200 shrink-0">$15 / $20</span>
               </div>
               <div class="flex justify-between items-center">
-                <span class="text-slate-100 pr-2">Réparation d'ongles (1–2 / 5+ ongles)</span>
+                <span class="text-slate-100 font-medium">Réparation (1–2 / 5+)</span>
                 <span class="font-semibold text-amber-200 shrink-0">$10 / $15</span>
               </div>
             </div>
@@ -327,11 +310,11 @@
             <span>RÉSERVATION · BOOK.TUINAILSPA.CA</span>
           </div>
           <h4 class="text-xs font-medium text-amber-100 tracking-wide">
-            <span class="text-amber-400 font-semibold">1.</span> Scannez le code
-            <span class="text-slate-400 mx-1">—</span>
-            <span class="text-amber-400 font-semibold">2.</span> Choisissez votre service
-            <span class="text-slate-400 mx-1">—</span>
-            <span class="text-amber-400 font-semibold">3.</span> C'est réservé !
+            <span class="text-amber-400 font-semibold">1.</span> Scanner
+            <span class="text-slate-400 mx-1">→</span>
+            <span class="text-amber-400 font-semibold">2.</span> Choisir
+            <span class="text-slate-400 mx-1">→</span>
+            <span class="text-amber-400 font-semibold">3.</span> Réservé !
           </h4>
         </div>
       </div>
@@ -354,7 +337,7 @@
     <div class="absolute top-3 left-3 right-3 z-20 flex items-center justify-between bg-slate-950/80 backdrop-blur px-3 py-1.5 rounded-lg border border-amber-400/30">
       <div class="flex items-center space-x-2">
         <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
-        <span class="text-[11px] font-medium uppercase tracking-wider text-slate-200">Soin &amp; Cadeau Offert</span>
+        <span class="text-[11px] font-medium uppercase tracking-wider text-slate-200">Cadeau Offert · 20 g</span>
       </div>
     </div>
 
@@ -385,7 +368,7 @@
           🎁 Cadeau Offert
         </p>
         <h3 id="aside-caption" class="text-xs font-normal tracking-wide text-amber-100 leading-snug">
-          "Réparez la peau sèche et repartez avec votre Crème aux Herbes 20 g OFFERTE"
+          "Crème aux Herbes 20 g OFFERTE avec l'option soin"
         </h3>
       </div>
     </div>
@@ -444,17 +427,17 @@
       {
         img: 'https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=900&auto=format&fit=crop',
         kicker: '🎁 Cadeau Offert',
-        caption: '"Réparez la peau sèche et repartez avec votre Crème aux Herbes 20 g OFFERTE"'
+        caption: '"Crème aux Herbes 20 g OFFERTE avec l\'option soin"'
       },
       {
         img: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=900&auto=format&fit=crop',
-        kicker: '✨ Soin Hiver · 20 g Offert',
-        caption: '"Talons et mains secs : choisissez Astragale, Huile d\'Olive ou Aloe Vera"'
+        kicker: '✨ 3 Choix · 20 g Offert',
+        caption: '"Astragale · Huile d\'Olive · Aloe Vera"'
       },
       {
         img: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?q=80&w=900&auto=format&fit=crop',
         kicker: '🛍️ Soin à Domicile',
-        caption: '"Crème Japonaise à 10 % d\'Urée (100 g) — Acide Hyaluronique & Squalane"'
+        caption: '"Crème Japonaise 10 % Urée (100 g) — En vente au salon"'
       }
     ];
     let asideIdx = 0;
