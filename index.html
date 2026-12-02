@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tui Nail Spa — Option Soin &amp; Cadeau Offert (FR)</title>
+  <title>Tui Nail Spa — Option Soin &amp; Extras (FR)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -116,10 +116,10 @@
       </div>
     </header>
 
-    <!-- NỘI DUNG CHÍNH -->
+    <!-- NỘI DUNG CHÍNH (TIẾNG PHÁP) -->
     <main class="flex-1 flex flex-col justify-center my-2 overflow-hidden">
 
-      <!-- TRANG 1: SURCLASSEMENT PIEDS & MAINS + CADEAU OFFERT + VENTE EN SALON -->
+      <!-- TRANG 1: SURCLASSEMENT PIEDS & MAINS + CADEAU 20G + VENTE EN SALON 100G -->
       <div id="tab-content-0" class="tab-content space-y-3">
         <div class="border-b border-amber-400/35 pb-2 flex justify-between items-end gap-3">
           <div>
@@ -127,19 +127,19 @@
               🎁 SURCLASSEMENT + CRÈME OFFERTE
             </span>
             <h2 class="text-xl md:text-2xl font-serif font-semibold text-amber-100 mt-0.5 leading-tight">
-              Peau Sèche ? Ajoutez un Soin &amp; Repartez avec un Cadeau
+              Peau Sèche ? Soin Ciblé + Crème 20 g OFFERTE
             </h2>
           </div>
-          <span class="text-xs text-amber-200 font-medium shrink-0">
-            15 min · +$20
+          <span class="text-xs text-amber-200 font-semibold bg-amber-400/15 border border-amber-400/40 px-3 py-1 rounded-full shrink-0">
+            +$20 · 15 min
           </span>
         </div>
 
         <div class="grid grid-cols-2 gap-3.5">
-          <!-- PIEDS -->
+          <!-- PIEDS (PÉDICURE) -->
           <div class="bg-slate-950/65 backdrop-blur-md p-4 rounded-xl border border-amber-400/30 shadow-lg flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between gap-2 mb-2.5">
+              <div class="flex items-center justify-between gap-2 mb-2">
                 <h3 class="text-base md:text-lg font-serif font-semibold text-amber-300 flex items-center">
                   <span class="mr-2 text-lg">🦶</span> Pieds (Pédicure)
                 </h3>
@@ -166,15 +166,15 @@
             </div>
           </div>
 
-          <!-- MAINS -->
+          <!-- MAINS (MANUCURE) -->
           <div class="bg-slate-950/65 backdrop-blur-md p-4 rounded-xl border border-amber-400/30 shadow-lg flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between gap-2 mb-2.5">
+              <div class="flex items-center justify-between gap-2 mb-2">
                 <h3 class="text-base md:text-lg font-serif font-semibold text-amber-300 flex items-center">
                   <span class="mr-2 text-lg">💅</span> Mains (Manucure)
                 </h3>
                 <span class="bg-amber-400/20 border border-amber-400/50 text-amber-200 font-semibold text-xs px-2.5 py-0.5 rounded-full shrink-0">
-                  $20 · 15 min
+                  +$20 · 15 min
                 </span>
               </div>
 
@@ -197,7 +197,7 @@
           </div>
         </div>
 
-        <!-- VENTE EN SALON -->
+        <!-- VENTE EN SALON (100 G) -->
         <div class="bg-gradient-to-r from-amber-500/20 via-red-950/65 to-slate-950/85 backdrop-blur-md border border-amber-400/50 rounded-xl px-4 py-3 shadow-lg flex items-center justify-between gap-4">
           <div class="flex items-center gap-3 min-w-0">
             <span class="text-xl shrink-0">🛍️</span>
@@ -211,7 +211,7 @@
         </div>
       </div>
 
-      <!-- TRANG 2: TREATMENT CHÂN TAY (PARAFFIN, COLLAGÈNE) & EXTRAS -->
+      <!-- TRANG 2: PARAFFINE, COLLAGÈNE & EXTRAS RAPIDES -->
       <div id="tab-content-1" class="tab-content hidden space-y-3">
         <div class="border-b border-amber-400/35 pb-2 flex justify-between items-end gap-2">
           <div>
@@ -396,6 +396,7 @@
   <script>
     lucide.createIcons();
 
+    // 1. Nền Noel chuyển màu mượt mà
     const noelGradients = [
       'radial-gradient(circle at 18% 20%, rgba(153, 27, 27, 0.72), transparent 55%), radial-gradient(circle at 82% 80%, rgba(6, 78, 59, 0.65), transparent 55%), linear-gradient(135deg, #1a0608 0%, #0b0f17 52%, #071914 100%)',
       'radial-gradient(circle at 80% 20%, rgba(180, 83, 9, 0.45), transparent 55%), radial-gradient(circle at 20% 80%, rgba(127, 29, 29, 0.68), transparent 55%), linear-gradient(135deg, #0d1612 0%, #110c14 50%, #1f080a 100%)',
@@ -410,6 +411,7 @@
     updateNoelBg();
     setInterval(updateNoelBg, 10000);
 
+    // 2. Hiệu ứng tuyết rơi
     const xmasSymbols = ['❄️', '✨', '❄️', '⭐', '🎄'];
     function createXmasItem() {
       const el = document.createElement('div');
@@ -423,6 +425,7 @@
     }
     setInterval(createXmasItem, 1600);
 
+    // 3. Slideshow cột phải (Tiếng Pháp)
     const asideSlides = [
       {
         img: 'https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=900&auto=format&fit=crop',
@@ -436,8 +439,8 @@
       },
       {
         img: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?q=80&w=900&auto=format&fit=crop',
-        kicker: '🛍️ Soin à Domicile',
-        caption: '"Crème Japonaise 10 % Urée (100 g) — En vente au salon"'
+        kicker: '🛍️ En Vente au Salon',
+        caption: '"Crème Japonaise 10 % Urée (100 g) — À l\'accueil"'
       }
     ];
     let asideIdx = 0;
@@ -448,6 +451,7 @@
       document.getElementById('aside-caption').textContent = asideSlides[asideIdx].caption;
     }, 9000);
 
+    // 4. Tự động chuyển 2 trang (mỗi 14 giây)
     let currentTab = 0;
     function switchTab(index) {
       currentTab = index;
