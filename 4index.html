@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tui Nail Spa — Option Soin &amp; Service Upgrade TV (FR/EN)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Lora:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #09090b;
+      color: #f8fafc;
+      letter-spacing: 0.015em;
+      line-height: 1.42;
+      -webkit-font-smoothing: antialiased;
+      overflow: hidden;
+    }
+    .font-serif {
+      font-family: 'Lora', Georgia, serif;
+      letter-spacing: 0.02em;
+    }
+
+    #noel-bg-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      transition: opacity 1.5s ease-in-out, background 1.5s ease-in-out;
+      pointer-events: none;
+    }
+
+    .xmas-item {
+      position: fixed;
+      top: -50px;
+      z-index: 9999;
+      pointer-events: none;
+      user-select: none;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+      animation: xmasFall linear forwards;
+    }
+
+    @keyframes xmasFall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.95;
+      }
+      100% {
+        transform: translateY(105vh) rotate(360deg);
+        opacity: 0.3;
+      }
+    }
+
+    .tab-content {
+      animation: fadeTab 0.45s ease;
+    }
+    @keyframes fadeTab {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Fallback Ken Burns gentle motion when local MP4 is absent on Ztalio cloud */
+    @keyframes kenBurnsSlow {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.07); }
+      100% { transform: scale(1); }
+    }
+    .ken-burns {
+      animation: kenBurnsSlow 18s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="h-screen w-screen flex overflow-hidden select-none relative">
+
+  <!-- LỚP NỀN NOEL CHUYỂN MÀU -->
+  <div id="noel-bg-layer"></div>
+
+  <!-- KHU VỰC NỘI DUNG NÂNG CẤP DỊCH VỤ BÊN TRÁI (73% — KHÔNG CÒN POP-UP CHE MÀN HÌNH) -->
+  <div class="w-[73%] h-full flex flex-col justify-between p-4 md:p-5 relative z-10">
+
+    <!-- HEADER (GIỮ NGUYÊN KHUNG SƯỜN) -->
+    <header class="flex items-center justify-between gap-3 bg-slate-950/65 backdrop-blur-md px-4 py-2 rounded-xl border border-amber-400/35 shadow-xl shrink-0">
+      <div class="flex items-center space-x-3 min-w-0">
+        <div class="w-11 h-11 flex items-center justify-center shrink-0">
+          <img
+            src="whitelogo.png"
+            alt="Tui Nail Spa Logo"
+            class="w-full h-full object-contain"
+            onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden'); document.getElementById('logo-fallback').classList.add('flex');"
+          >
+          <div id="logo-fallback" class="hidden w-10 h-10 rounded-lg bg-gradient-to-br from-amber-300 via-amber-400 to-amber-600 text-slate-950 items-center justify-center shadow-md">
+            <svg viewBox="0 0 36 36" class="w-7 h-7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="32" height="32" rx="7" stroke="#09090b" stroke-width="1.5" stroke-opacity="0.35"/>
+              <text x="18" y="22.5" text-anchor="middle" fill="#09090b" font-family="Lora, Georgia, serif" font-weight="700" font-size="13" letter-spacing="0.8">TUI</text>
+            </svg>
+          </div>
+        </div>
+        <div class="flex flex-col justify-center min-w-0">
+          <h1 class="text-lg font-serif font-semibold tracking-wider text-amber-200 leading-tight truncate">
+            TUI NAIL SPA 🎄
+          </h1>
+          <p class="text-[10px] text-amber-100/80 leading-snug truncate">
+            Mon–Wed, Sat–Sun: 8:00 AM–7:00 PM · Thu–Fri: 8:00 AM–8:00 PM
+          </p>
+        </div>
+      </div>
+
+      <div class="hidden xl:flex items-center space-x-3 bg-slate-950/60 px-3 py-1.5 rounded-xl border border-amber-400/30 shrink-0">
+        <div class="flex items-center space-x-1.5 text-slate-200 text-[11px]">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i>
+          <span>1570 Rue Saint-Timothée, H2L 3N9</span>
+        </div>
+        <span class="text-slate-600">|</span>
+        <a href="tel:4387777043" class="flex items-center space-x-1.5 text-amber-300 font-semibold text-[11px] hover:text-amber-200 transition">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i>
+          <span>(438) 777-7043</span>
+        </a>
+      </div>
+
+      <div class="flex items-center space-x-1 bg-slate-950/55 p-1 rounded-full border border-amber-400/25 shrink-0" id="tabs-container">
+        <button onclick="switchTab(0)" class="tab-btn px-3 py-1 rounded-full text-[11px] font-semibold transition-all duration-300 bg-amber-500 text-slate-950 shadow" data-tab="0">
+          1. Option Soin (FR)
+        </button>
+        <button onclick="switchTab(1)" class="tab-btn px-3 py-1 rounded-full text-[11px] font-medium transition-all duration-300 text-slate-200 hover:text-white hover:bg-slate-800/70" data-tab="1">
+          2. Service Upgrade (EN)
+        </button>
+        <button onclick="switchTab(2)" class="tab-btn px-3 py-1 rounded-full text-[11px] font-medium transition-all duration-300 text-slate-200 hover:text-white hover:bg-slate-800/70" data-tab="2">
+          3. Autres Extras (FR/EN)
+        </button>
+      </div>
+    </header>
+
+    <!-- NỘI DUNG CHÍNH: UPGRADE DỊCH VỤ & QUÀ TẶNG EN/FR -->
+    <main class="flex-1 flex flex-col justify-center my-2 overflow-hidden">
+
+      <!-- =========================================================
+           TAB 0 (FRANÇAIS): OPTION SOIN & CADEAU OFFERT
+           ========================================================= -->
+      <div id="tab-content-0" class="tab-content space-y-3">
+        <div class="border-b border-amber-400/35 pb-2 flex justify-between items-end gap-3">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-amber-300 uppercase tracking-[0.14em]">
+              ✨ OPTION SOIN &amp; CADEAU OFFERT
+            </span>
+            <h2 class="text-xl md:text-2xl font-serif font-semibold text-amber-100 mt-0.5 leading-tight">
+              Améliorez votre Manucure ou Pédicure
+            </h2>
+          </div>
+          <span class="text-xs text-amber-100/90 italic text-right max-w-md leading-snug">
+            Réparez la peau sèche et crevassée et repartez avec une crème réparatrice offerte.
+          </span>
+        </div>
+
+        <!-- 2 CỘT PÉDICURE & MANUCURE (FR) -->
+        <div class="grid grid-cols-2 gap-3.5">
+          <!-- Card 1: Pour les Pédicures -->
+          <div class="bg-slate-950/65 backdrop-blur-md p-4 rounded-xl border border-amber-400/30 shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <h3 class="text-base md:text-lg font-serif font-semibold text-amber-300 flex items-center">
+                  <span class="mr-2 text-lg">🦶</span> Pour les Pédicures
+                </h3>
+                <span class="bg-amber-400/20 border border-amber-400/50 text-amber-200 font-semibold text-xs px-2.5 py-0.5 rounded-full shrink-0">
+                  +$20 · 15 min
+                </span>
+              </div>
+
+              <div class="bg-red-950/45 border border-amber-400/25 rounded-lg px-3 py-2 mb-2.5">
+                <p class="text-xs md:text-sm font-semibold text-amber-100 leading-snug">
+                  Choisissez l'option : <span class="text-white">Soin Anti-Callosités Intensif (Talons)</span>
+                </p>
+              </div>
+
+              <p class="text-xs md:text-sm text-slate-200 leading-relaxed mb-3">
+                Traitement intensif des talons et chevilles secs et crevassés + massage léger.
+              </p>
+            </div>
+
+            <!-- Highlighted Gift Box -->
+            <div class="bg-gradient-to-r from-emerald-950/85 via-emerald-900/55 to-amber-950/55 border border-emerald-400/50 rounded-xl p-3 shadow-inner">
+              <div class="flex items-start gap-2.5">
+                <span class="text-lg leading-none mt-0.5">🎁</span>
+                <div>
+                  <p class="text-xs md:text-sm font-semibold text-emerald-200 leading-snug">
+                    1 Crème Réparatrice aux Herbes (20 g) OFFERTE
+                  </p>
+                  <p class="text-[11px] md:text-xs text-amber-100/90 mt-0.5">
+                    (au choix : <strong class="text-amber-300 font-semibold">Astragale</strong>, <strong class="text-amber-300 font-semibold">Huile d'Olive</strong> ou <strong class="text-amber-300 font-semibold">Aloe Vera</strong>)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Pour les Manucures -->
+          <div class="bg-slate-950/65 backdrop-blur-md p-4 rounded-xl border border-amber-400/30 shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <h3 class="text-base md:text-lg font-serif font-semibold text-amber-300 flex items-center">
+                  <span class="mr-2 text-lg">💅</span> Pour les Manucures
+                </h3>
+                <span class="bg-amber-400/20 border border-amber-400/50 text-amber-200 font-semibold text-xs px-2.5 py-0.5 rounded-full shrink-0">
+                  $20 · 15 min
+                </span>
+              </div>
+
+              <div class="bg-red-950/45 border border-amber-400/25 rounded-lg px-3 py-2 mb-2.5">
+                <p class="text-xs md:text-sm font-semibold text-amber-100 leading-snug">
+                  Choisissez l'option : <span class="text-white">Gommage Exfoliant &amp; Soin Peau Sèche</span>
+                </p>
+              </div>
+
+              <p class="text-xs md:text-sm text-slate-200 leading-relaxed mb-3">
+                Gommage doux et massage relaxant pour mains et doigts secs.
+              </p>
+            </div>
+
+            <!-- Highlighted Gift Box -->
+            <div class="bg-gradient-to-r from-emerald-950/85 via-emerald-900/55 to-amber-950/55 border border-emerald-400/50 rounded-xl p-3 shadow-inner">
+              <div class="flex items-start gap-2.5">
+                <span class="text-lg leading-none mt-0.5">🎁</span>
+                <div>
+                  <p class="text-xs md:text-sm font-semibold text-emerald-200 leading-snug">
+                    1 Crème Réparatrice aux Herbes (20 g) OFFERTE
+                  </p>
+                  <p class="text-[11px] md:text-xs text-amber-100/90 mt-0.5">
+                    (au choix : <strong class="text-amber-300 font-semibold">Astragale</strong>, <strong class="text-amber-300 font-semibold">Huile d'Olive</strong> ou <strong class="text-amber-300 font-semibold">Aloe Vera</strong>)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Full-Width Retail Banner Card (FR) -->
+        <div class="bg-gradient-to-r from-amber-500/20 via-red-950/65 to-slate-950/85 backdrop-blur-md border border-amber-400/50 rounded-xl p-3.5 shadow-lg flex items-center justify-between gap-4">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-lg bg-amber-400/20 border border-amber-400/45 flex items-center justify-center text-lg shrink-0">
+              🛍️
+            </div>
+            <div class="min-w-0">
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-amber-300 mb-0.5">
+                🛍️ Disponible en Salon pour Soin à Domicile
+              </p>
+              <p class="text-xs md:text-sm text-slate-100 leading-snug">
+                <strong class="text-amber-200 font-semibold">Crème Japonaise à 10 % d'Urée (100 g)</strong> — Hydratation et réparation intenses pour talons, chevilles et doigts très secs (avec acide hyaluronique et squalane). <strong class="text-amber-300 font-semibold">Demandez à l'accueil pour acheter !</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =========================================================
+           TAB 1 (ENGLISH): SERVICE UPGRADE & FREE GIFT
+           ========================================================= -->
+      <div id="tab-content-1" class="tab-content hidden space-y-3">
+        <div class="border-b border-amber-400/35 pb-2 flex justify-between items-end gap-3">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-amber-300 uppercase tracking-[0.14em]">
+              ✨ SERVICE UPGRADE &amp; FREE GIFT
+            </span>
+            <h2 class="text-xl md:text-2xl font-serif font-semibold text-amber-100 mt-0.5 leading-tight">
+              Upgrade Your Mani or Pedi
+            </h2>
+          </div>
+          <span class="text-xs text-amber-100/90 italic text-right max-w-md leading-snug">
+            Treat dry, cracked skin and take home a complimentary herbal repair cream.
+          </span>
+        </div>
+
+        <!-- 2 CỘT PEDICURE & MANICURE (EN) -->
+        <div class="grid grid-cols-2 gap-3.5">
+          <!-- Card 1: For Pedicure Services -->
+          <div class="bg-slate-950/65 backdrop-blur-md p-4 rounded-xl border border-amber-400/30 shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <h3 class="text-base md:text-lg font-serif font-semibold text-amber-300 flex items-center">
+                  <span class="mr-2 text-lg">🦶</span> For Pedicure Services
+                </h3>
+                <span class="bg-amber-400/20 border border-amber-400/50 text-amber-200 font-semibold text-xs px-2.5 py-0.5 rounded-full shrink-0">
+                  +$20 · 15 mins
+                </span>
+              </div>
+
+              <div class="bg-red-950/45 border border-amber-400/25 rounded-lg px-3 py-2 mb-2.5">
+                <p class="text-xs md:text-sm font-semibold text-amber-100 leading-snug">
+                  Select Add-On: <span class="text-white">Extra Callus Remover (Heels)</span>
+                </p>
+              </div>
+
+              <p class="text-xs md:text-sm text-slate-200 leading-relaxed mb-3">
+                Deep callus smoothing for rough, cracked heels &amp; ankles + light massage.
+              </p>
+            </div>
+
+            <!-- Highlighted Gift Box -->
+            <div class="bg-gradient-to-r from-emerald-950/85 via-emerald-900/55 to-amber-950/55 border border-emerald-400/50 rounded-xl p-3 shadow-inner">
+              <div class="flex items-start gap-2.5">
+                <span class="text-lg leading-none mt-0.5">🎁</span>
+                <div>
+                  <p class="text-xs md:text-sm font-semibold text-emerald-200 leading-snug">
+                    FREE 20g Herbal Cracked-Skin Cream
+                  </p>
+                  <p class="text-[11px] md:text-xs text-amber-100/90 mt-0.5">
+                    (choice of <strong class="text-amber-300 font-semibold">Astragalus</strong>, <strong class="text-amber-300 font-semibold">Olive Oil</strong>, or <strong class="text-amber-300 font-semibold">Aloe Vera</strong>)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: For Manicure Services -->
+          <div class="bg-slate-950/65 backdrop-blur-md p-4 rounded-xl border border-amber-400/30 shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <h3 class="text-base md:text-lg font-serif font-semibold text-amber-300 flex items-center">
+                  <span class="mr-2 text-lg">💅</span> For Manicure Services
+                </h3>
+                <span class="bg-amber-400/20 border border-amber-400/50 text-amber-200 font-semibold text-xs px-2.5 py-0.5 rounded-full shrink-0">
+                  $20 · 15 mins
+                </span>
+              </div>
+
+              <div class="bg-red-950/45 border border-amber-400/25 rounded-lg px-3 py-2 mb-2.5">
+                <p class="text-xs md:text-sm font-semibold text-amber-100 leading-snug">
+                  Select Add-On: <span class="text-white">Exfoliating &amp; Dry-Skin Care</span>
+                </p>
+              </div>
+
+              <p class="text-xs md:text-sm text-slate-200 leading-relaxed mb-3">
+                Gentle exfoliation &amp; relaxing massage for dry hands &amp; fingertips.
+              </p>
+            </div>
+
+            <!-- Highlighted Gift Box -->
+            <div class="bg-gradient-to-r from-emerald-950/85 via-emerald-900/55 to-amber-950/55 border border-emerald-400/50 rounded-xl p-3 shadow-inner">
+              <div class="flex items-start gap-2.5">
+                <span class="text-lg leading-none mt-0.5">🎁</span>
+                <div>
+                  <p class="text-xs md:text-sm font-semibold text-emerald-200 leading-snug">
+                    FREE 20g Herbal Cracked-Skin Cream
+                  </p>
+                  <p class="text-[11px] md:text-xs text-amber-100/90 mt-0.5">
+                    (choice of <strong class="text-amber-300 font-semibold">Astragalus</strong>, <strong class="text-amber-300 font-semibold">Olive Oil</strong>, or <strong class="text-amber-300 font-semibold">Aloe Vera</strong>)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Full-Width Retail Banner Card (EN) -->
+        <div class="bg-gradient-to-r from-amber-500/20 via-red-950/65 to-slate-950/85 backdrop-blur-md border border-amber-400/50 rounded-xl p-3.5 shadow-lg flex items-center justify-between gap-4">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-lg bg-amber-400/20 border border-amber-400/45 flex items-center justify-center text-lg shrink-0">
+              🛍️
+            </div>
+            <div class="min-w-0">
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-amber-300 mb-0.5">
+                🛍️ Available In-Salon for Home Care
+              </p>
+              <p class="text-xs md:text-sm text-slate-100 leading-snug">
+                <strong class="text-amber-200 font-semibold">Japanese 10% Urea Cream (100g)</strong> — Intensive moisture &amp; repair for severely dry heels, ankles &amp; fingertips (with Hyaluronic Acid &amp; Squalane). <strong class="text-amber-300 font-semibold">Ask at reception to purchase!</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =========================================================
+           TAB 2 (FR/EN): AUTRES EXTRAS & SURCLASSEMENTS POPULAIRES
+           ========================================================= -->
+      <div id="tab-content-2" class="tab-content hidden space-y-3">
+        <div class="border-b border-amber-400/35 pb-2 flex justify-between items-end gap-2">
+          <div>
+            <span class="text-[11px] font-semibold text-amber-300 uppercase tracking-[0.14em]">
+              ✨ SURCLASSEMENTS POPULAIRES • POPULAR ADD-ONS
+            </span>
+            <h2 class="text-xl md:text-2xl font-serif font-semibold text-amber-100 mt-0.5 leading-tight">
+              Autres Soins Spa, Protection &amp; Nail Art
+            </h2>
+          </div>
+          <span class="text-xs text-amber-100/85 italic shrink-0">
+            Personnalisez votre rendez-vous • Customize your visit
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3.5">
+          <!-- Card 1: Soins Spa & Protection / Spa & Nail Care -->
+          <div class="bg-slate-950/65 backdrop-blur-md p-4 rounded-xl border border-amber-400/30 shadow-lg flex flex-col justify-center">
+            <h3 class="text-base font-serif font-semibold text-amber-300 mb-2.5 flex items-center">
+              <i data-lucide="heart" class="w-4 h-4 mr-2 text-amber-400 shrink-0"></i> Soins Spa &amp; Protection / Spa &amp; Nail Care
+            </h3>
+            <div class="text-xs md:text-[13px] space-y-2 leading-snug">
+              <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
+                <span class="text-slate-100 pr-2">Paraffine Chaude Mains / Warm Paraffin Hands</span>
+                <span class="font-semibold text-amber-200 shrink-0">$12 · 10 min</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
+                <span class="text-slate-100 pr-2">Paraffine Chaude Pieds / Warm Paraffin Feet</span>
+                <span class="font-semibold text-amber-200 shrink-0">$15 · 10 min</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
+                <span class="text-slate-100 pr-2">Soin au Collagène / Collagen Treatment</span>
+                <span class="font-semibold text-amber-200 shrink-0">$10 · 10 min</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
+                <span class="text-slate-100 pr-2">Gel Calcium Renforcé / Extra Strong Calcium Gel</span>
+                <span class="font-semibold text-amber-300 shrink-0">+$5 · 5 min</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
+                <span class="text-slate-100 pr-2">Nettoyage des Cuticules / Cuticle Clean-Up</span>
+                <span class="font-semibold text-amber-200 shrink-0">$10 · 5 min</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-slate-100 pr-2">Gainage Protecteur / Overlay on Natural Nails</span>
+                <span class="font-semibold text-amber-300 shrink-0">$37 – $52 · 45 min</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Éclat Shellac & Nail Art / Shellac & Nail Art -->
+          <div class="bg-slate-950/65 backdrop-blur-md p-4 rounded-xl border border-amber-400/30 shadow-lg flex flex-col justify-center">
+            <h3 class="text-base font-serif font-semibold text-amber-300 mb-2.5 flex items-center">
+              <i data-lucide="sparkles" class="w-4 h-4 mr-2 text-amber-400 shrink-0"></i> Éclat Shellac &amp; Nail Art / Shellac &amp; Nail Art
+            </h3>
+            <div class="text-xs md:text-[13px] space-y-2 leading-snug">
+              <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
+                <span class="text-slate-100 pr-2">Surclassement Vernis Shellac / Shellac Polish Upgrade</span>
+                <span class="font-semibold text-amber-300 shrink-0">+$10</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
+                <span class="text-slate-100 pr-2">Nail Art Simple (French, lignes, points / Basic Art)</span>
+                <span class="font-semibold text-amber-200 shrink-0">$10 · 15 min</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
+                <span class="text-slate-100 pr-2">Effet Chrome ou Œil de Chat / Chrome, Cat Eye</span>
+                <span class="font-semibold text-amber-200 shrink-0">$15 · 15 min</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
+                <span class="text-slate-100 pr-2">Peinture à main, 3D, Sur mesure / Custom &amp; 3D Charms</span>
+                <span class="font-semibold text-amber-300 shrink-0">$25+ · 45 min</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-slate-700/60 pb-1.5">
+                <span class="text-slate-100 pr-2">Retrait Shellac / Pose d'ongles (Removal)</span>
+                <span class="font-semibold text-amber-200 shrink-0">$15 / $20</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-slate-100 pr-2">Réparation d'ongles (1–2 / 5+ ongles)</span>
+                <span class="font-semibold text-amber-200 shrink-0">$10 / $15</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- FOOTER: QR CODE & CONTACT INFO (GIỮ NGUYÊN 100% KHUNG SƯỜN MẪU) -->
+    <div class="mt-1 pt-1 flex items-center justify-between bg-slate-950/65 backdrop-blur-md px-3.5 py-2 rounded-xl border border-amber-400/35 shadow-xl shrink-0">
+      <div class="flex items-center space-x-3">
+        <div class="p-1 bg-white rounded-lg shadow-lg shrink-0">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://book.tuinailspa.ca" alt="Booking QR Code" class="w-11 h-11">
+        </div>
+        <div class="flex flex-col justify-center">
+          <div class="inline-flex items-center space-x-1.5 px-2 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-[10px] font-medium mb-0.5 w-max tracking-wider">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+            <span>RÉSERVATION • BOOK.TUINAILSPA.CA</span>
+          </div>
+          <h4 class="text-xs font-medium text-amber-100 tracking-wide">
+            <span class="text-amber-400 font-semibold">1.</span> Scannez le code
+            <span class="text-slate-400 mx-1">—</span>
+            <span class="text-amber-400 font-semibold">2.</span> Choisissez votre service
+            <span class="text-slate-400 mx-1">—</span>
+            <span class="text-amber-400 font-semibold">3.</span> C'est réservé !
+          </h4>
+        </div>
+      </div>
+
+      <div class="text-right border-l border-slate-700/80 pl-4 flex flex-col justify-center shrink-0">
+        <div class="flex items-center justify-end space-x-1.5 text-amber-300 font-semibold text-xs tracking-wide whitespace-nowrap">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-amber-400"></i>
+          <span>Garantie 7 jours</span>
+        </div>
+        <div class="text-[11px] text-slate-300 italic mt-0.5 whitespace-nowrap">
+          1570 Rue Saint-Timothée, Montréal, QC H2L 3N9 • (438) 777-7043
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CỘT PHẢI: GALERIE SOIN & CADEAU OFFERT (27% - GIỮ NGUYÊN BỐ CỤC) -->
+  <aside class="w-[27%] h-full bg-slate-950 border-l border-amber-400/25 flex flex-col relative z-10 overflow-hidden">
+    <div class="absolute top-3 left-3 right-3 z-20 flex items-center justify-between bg-slate-950/80 backdrop-blur px-3 py-1.5 rounded-lg border border-amber-400/30">
+      <div class="flex items-center space-x-2">
+        <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+        <span class="text-[11px] font-medium uppercase tracking-wider text-slate-200">Soin &amp; Cadeau Offert • Free Gift</span>
+      </div>
+    </div>
+
+    <div class="relative flex-1 w-full h-full bg-slate-950 flex items-center justify-center overflow-hidden">
+      <!-- Fallback Spa Slideshow Image (tự động hiển thị nếu Ztalio không có 1012(4).mp4) -->
+      <img
+        id="video-fallback-img"
+        src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=900&auto=format&fit=crop"
+        alt="Tui Nail Spa Herbal Care"
+        class="absolute inset-0 w-full h-full object-cover ken-burns opacity-90"
+      >
+
+      <video
+        id="nail-video"
+        class="relative z-10 w-full h-full object-cover"
+        autoplay
+        loop
+        muted
+        playsinline
+        onerror="this.style.display='none';"
+      >
+        <source src="1012(4).mp4" type="video/mp4" onerror="document.getElementById('nail-video').style.display='none';">
+      </video>
+
+      <div class="absolute inset-0 z-10 bg-gradient-to-t from-slate-950 via-slate-950/20 to-slate-950/45 pointer-events-none"></div>
+
+      <!-- Bottom Glass Caption Card -->
+      <div class="absolute bottom-3 left-3 right-3 z-20 bg-slate-950/85 backdrop-blur p-3 rounded-xl border border-amber-400/35 text-center shadow-xl">
+        <p id="aside-kicker" class="text-[10px] text-amber-400 font-semibold uppercase tracking-[0.14em] mb-0.5">
+          🎁 Cadeau Offert • Complimentary Gift
+        </p>
+        <h3 id="aside-caption" class="text-xs font-normal tracking-wide text-amber-100 leading-snug">
+          "Réparez la peau sèche &amp; repartez avec votre Crème aux Herbes 20 g OFFERTE"
+        </h3>
+      </div>
+    </div>
+
+    <!-- Bottom 3-Thumbnail Strip: Astragale, Huile d'Olive (POPULAIRE), Aloe Vera -->
+    <div class="h-18 bg-slate-950 border-t border-slate-800 p-2 grid grid-cols-3 gap-1.5 shrink-0">
+      <div class="relative rounded overflow-hidden border border-slate-800">
+        <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?q=80&w=400&auto=format&fit=crop" class="w-full h-full object-cover" alt="Astragale Herbal Cream">
+        <div class="absolute inset-0 bg-slate-950/35"></div>
+        <span class="absolute bottom-0.5 left-0.5 bg-slate-950/85 text-amber-200 font-semibold text-[7px] px-1 rounded">ASTRAGALE</span>
+      </div>
+      <div class="relative rounded overflow-hidden border border-amber-500/45">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=400&auto=format&fit=crop" class="w-full h-full object-cover" alt="Huile d'Olive Herbal Cream">
+        <div class="absolute inset-0 bg-slate-950/35"></div>
+        <span class="absolute top-0.5 left-0.5 bg-slate-950/85 text-amber-100 font-medium text-[6.5px] px-1 rounded">HUILE D'OLIVE</span>
+        <span class="absolute bottom-0.5 right-0.5 bg-amber-500 text-slate-950 font-semibold text-[7px] px-1 rounded">POPULAIRE</span>
+      </div>
+      <div class="relative rounded overflow-hidden border border-slate-800">
+        <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=400&auto=format&fit=crop" class="w-full h-full object-cover" alt="Aloe Vera Herbal Cream">
+        <div class="absolute inset-0 bg-slate-950/35"></div>
+        <span class="absolute bottom-0.5 left-0.5 bg-slate-950/85 text-emerald-200 font-semibold text-[7px] px-1 rounded">ALOE VERA</span>
+      </div>
+    </div>
+  </aside>
+
+  <script>
+    lucide.createIcons();
+
+    // Tham số URL hỗ trợ Ztalio: ?tab=0|1|2, ?lang=fr|en, ?mode=fr-en, ?speed=14
+    const urlParams = new URLSearchParams(window.location.search);
+    const tabParam = urlParams.get('tab');
+    const langParam = (urlParams.get('lang') || '').toLowerCase();
+    const modeParam = (urlParams.get('mode') || '').toLowerCase();
+    const speedSec = Math.max(5, parseInt(urlParams.get('speed') || '14', 10) || 14);
+
+    // 1. NỀN NOEL CHUYỂN MÀU MƯỢT MÀ MỖI 10 GIÂY
+    const noelGradients = [
+      'radial-gradient(circle at 18% 20%, rgba(153, 27, 27, 0.72), transparent 55%), radial-gradient(circle at 82% 80%, rgba(6, 78, 59, 0.65), transparent 55%), linear-gradient(135deg, #1a0608 0%, #0b0f17 52%, #071914 100%)',
+      'radial-gradient(circle at 80% 20%, rgba(180, 83, 9, 0.45), transparent 55%), radial-gradient(circle at 20% 80%, rgba(127, 29, 29, 0.68), transparent 55%), linear-gradient(135deg, #0d1612 0%, #110c14 50%, #1f080a 100%)',
+      'radial-gradient(circle at 50% 15%, rgba(127, 29, 29, 0.6), transparent 60%), radial-gradient(circle at 50% 85%, rgba(217, 119, 6, 0.25), transparent 55%), linear-gradient(135deg, #14080a 0%, #090d16 55%, #062118 100%)'
+    ];
+    let bgIndex = 0;
+    const bgLayer = document.getElementById('noel-bg-layer');
+    function updateNoelBg() {
+      bgLayer.style.background = noelGradients[bgIndex];
+      bgIndex = (bgIndex + 1) % noelGradients.length;
+    }
+    updateNoelBg();
+    setInterval(updateNoelBg, 10000);
+
+    // 2. HIỆU ỨNG TUYẾT RƠI NHẸ (.xmas-item)
+    const xmasSymbols = ['❄️', '✨', '❄️', '⭐', '🎄'];
+    function createXmasItem() {
+      const el = document.createElement('div');
+      el.className = 'xmas-item';
+      el.textContent = xmasSymbols[Math.floor(Math.random() * xmasSymbols.length)];
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.fontSize = (12 + Math.random() * 12) + 'px';
+      el.style.animationDuration = (9 + Math.random() * 8) + 's';
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 18000);
+    }
+    setInterval(createXmasItem, 1600);
+
+    // 3. CAPTION & FALLBACK SLIDESHOW CỘT PHẢI (27%)
+    const asideSlides = [
+      {
+        img: 'https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=900&auto=format&fit=crop',
+        kicker: '🎁 Cadeau Offert • Complimentary Gift',
+        caption: '"Réparez la peau sèche & repartez avec votre Crème aux Herbes 20 g OFFERTE"'
+      },
+      {
+        img: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=900&auto=format&fit=crop',
+        kicker: '✨ Winter Skin Care • Free 20g Gift',
+        caption: '"Treat dry skin & take home a FREE 20g Herbal Cream"'
+      },
+      {
+        img: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?q=80&w=900&auto=format&fit=crop',
+        kicker: '🛍️ Soin à Domicile • Home Care',
+        caption: '"Crème Japonaise 10 % d\'Urée (100 g) — Hyaluronic Acid & Squalane"'
+      }
+    ];
+    let asideIdx = 0;
+    setInterval(() => {
+      asideIdx = (asideIdx + 1) % asideSlides.length;
+      const fallbackImg = document.getElementById('video-fallback-img');
+      const kickerEl = document.getElementById('aside-kicker');
+      const captionEl = document.getElementById('aside-caption');
+      if (fallbackImg) fallbackImg.src = asideSlides[asideIdx].img;
+      if (kickerEl) kickerEl.textContent = asideSlides[asideIdx].kicker;
+      if (captionEl) captionEl.textContent = asideSlides[asideIdx].caption;
+    }, 9000);
+
+    // 4. HỆ THỐNG CHUYỂN TAB TRỰC TIẾP TRÊN MÀN HÌNH (KHÔNG DÙNG POP-UP)
+    const totalTabs = 3;
+    let currentTab = 0;
+    if (tabParam !== null && ['0', '1', '2'].includes(tabParam)) {
+      currentTab = parseInt(tabParam, 10);
+    } else if (langParam === 'en') {
+      currentTab = 1;
+    } else if (langParam === 'fr') {
+      currentTab = 0;
+    }
+
+    function switchTab(index) {
+      currentTab = index;
+      for (let i = 0; i < totalTabs; i++) {
+        const panel = document.getElementById('tab-content-' + i);
+        const btn = document.querySelector(`.tab-btn[data-tab="${i}"]`);
+        if (i === index) {
+          panel.classList.remove('hidden');
+          btn.className = 'tab-btn px-3 py-1 rounded-full text-[11px] font-semibold transition-all duration-300 bg-amber-500 text-slate-950 shadow';
+        } else {
+          panel.classList.add('hidden');
+          btn.className = 'tab-btn px-3 py-1 rounded-full text-[11px] font-medium transition-all duration-300 text-slate-200 hover:text-white hover:bg-slate-800/70';
+        }
+      }
+    }
+    switchTab(currentTab);
+
+    // Tự động chuyển tab nếu không khóa cố định 1 tab / 1 ngôn ngữ
+    const isLockedSingleTab = (tabParam !== null && ['0', '1', '2'].includes(tabParam)) || langParam === 'fr' || langParam === 'en';
+    if (!isLockedSingleTab) {
+      setInterval(() => {
+        if (modeParam === 'fr-en') {
+          switchTab(currentTab === 0 ? 1 : 0);
+        } else {
+          switchTab((currentTab + 1) % totalTabs);
+        }
+      }, speedSec * 1000);
+    }
+
+    // Hỗ trợ phím điều khiển Roku / bàn phím để chuyển nhanh tab
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') switchTab((currentTab + 1) % totalTabs);
+      if (e.key === 'ArrowLeft') switchTab((currentTab - 1 + totalTabs) % totalTabs);
+    });
+  </script>
+</body>
+</html>
